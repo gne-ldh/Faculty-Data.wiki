@@ -2,13 +2,13 @@ Welcome to the Faculty-Data wiki!
 
 # About
 
-write about here
+This Project consists of a login system with two methods login with Linkedin or login without Linkedin. Login without Linkedin will have sign up and reset password option. Which is further connected to the database. Login with linkedin need not to sign up and fetches the data from Linkedin for some fields like profile picture, name, email ID etc using oauth 2.0 api.
 
 # Objectives
 
-1. O1
-1. O2
-1. O3
+1. O1: To Fetch online available data from social media like Linkedin to use it for any useful purpose.  
+1. O2: To reuse and centralize the information already available online.
+1. O3: 
 
 # Technology
 
@@ -19,3 +19,15 @@ write about here
 # Approach
 
 # Comments
+
+### Initial Discussion 
+##### It was supposed to learn and work on fetching of data from Linkedin. 
+***
+### Development so far
+##### Till now, the project has come up with one login module. which consists of a system with two methods login with Linkedin or login without Linkedin. Login without Linkedin will have sign up and reset password option. Login with linkedin need not to sign up and fetches the data from Linkedin for some fields using oauth 2.0 api. 
+***
+### Issues in development
+##### It is also very right that if we have plenty of systems already available so what was the need of login system. So there is the need of a proper planning to implement this project in right direction and getting the fruitful results.
+***
+### Guidance and Help
+It is a request to kindly provide the complete requirements of the project along with some learning directions that how one can implement this in a better way. It will definitely come up with desired outputs soon. So help and guide the team accordingly to learn and implement.
