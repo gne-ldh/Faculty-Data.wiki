@@ -30,4 +30,4 @@ This Project consists of a login system with two methods login with Linkedin or 
 ##### It is also very right that if we have plenty of systems already available so what was the need of login system. So there is the need of a proper planning to implement this project in right direction and getting the fruitful results.
 ***
 ### Guidance and Help
-It is a request to kindly provide the complete requirements of the project along with some learning directions that how one can implement this in a better way. It will definitely come up with desired outputs soon. So help and guide the team accordingly to learn and implement.
+##### It is a request to kindly provide the complete requirements of the project along with some learning directions that how one can implement this in a better way. It will definitely come up with desired outputs soon. So help and guide the team accordingly to learn and implement.
