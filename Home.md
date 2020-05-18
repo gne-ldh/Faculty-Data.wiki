@@ -12,7 +12,7 @@ This Project consists of a login system with two methods login with Linkedin or 
 
 # Technology
 
-.. .. 
+HTML, CSS and PHP 
 
 # Road map
 
