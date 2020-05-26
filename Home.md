@@ -24,19 +24,13 @@ HTML, CSS and PHP
 
 It was supposed to learn and work on fetching of data from LinkedIn. 
 
-***
-
 ### Development so far
 
 Till now, the project has come up with one login module. which consists of a system with two methods login with LinkedIn or login without LinkedIn. Login without LinkedIn will have sign up and reset password option. Login with LinkedIn need not to sign up and it directly signs in and fetches the data from LinkedIn for some fields using OAuth 2.0. 
 
-***
-
 ### Issues in development
 
 It is also very right that if we have plenty of systems already available so what was the need of login system. So there is the need of a proper planning to implement this project in right direction and getting the fruitful results.
-
-***
 
 ### Guidance and Help
 
