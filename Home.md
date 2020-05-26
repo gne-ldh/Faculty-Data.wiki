@@ -6,9 +6,9 @@ This Project consists of a login system with two methods login with LinkedIn or 
 
 # Objectives
 
-1. O1: To Fetch online available data from social media like LinkedIn to use it for any useful purpose.  
-1. O2: To get required data for faculty profile from LinkedIn.
-1. O3: To reuse and centralize the information already available online.
+1. To Fetch online available data from social media like LinkedIn to use it for any useful purpose.  
+1. To get required data for faculty profile from LinkedIn.
+1. To reuse and centralize the information already available online.
 
 # Technology
 
